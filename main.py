@@ -1,3 +1,10 @@
+"""Write the self-incriminating bug-report subject line to /output/entry.txt.
+
+The reporter is plainly at fault: three self-blocks for messaging
+himself at 2am, then a spam report against himself, leaving search
+with 0 results for his own name.
+"""
+
 import os
 
 LINE = (
