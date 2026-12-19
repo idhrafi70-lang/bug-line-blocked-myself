@@ -1,16 +1,13 @@
 """Write the self-incriminating bug-report subject line to /output/entry.txt.
 
-The reporter is plainly at fault: three self-blocks for messaging
-himself at 2am, then a spam report against himself, leaving search
-with 0 results for his own name.
+The reporter is plainly at fault: his 2,000-word report vanished after
+he selected all 2,000 words himself, pressed Delete, then clicked Save
+to keep it safe.
 """
 
 import os
 
-LINE = (
-    "BUG: Search finds 0 results for my own name since I blocked myself "
-    "3 times for messaging myself at 2am, then reported me for spam"
-)
+LINE = "BUG: My 2,000-word report vanished after I selected all 2,000 words, pressed Delete, and clicked Save to keep it safe"
 
 
 def main():
